@@ -1,5 +1,7 @@
 ## 🌟 Quests
 
+> **Quests is no longer maintained.** This repository is preserved for historical reference. Do not use the legacy app for new quests or deposits. Retiring the app does not shut down the contracts or change any existing positions.
+
 [![Continuous Integration](https://github.com/1Hive/quests/actions/workflows/continuous-integration.yml/badge.svg?branch=main)](https://github.com/1Hive/quests/actions/workflows/continuous-integration.yml)
 [![codecov](https://codecov.io/gh/1hive/quests/branch/main/graph/badge.svg?token=IDwI3r7ExZ)](https://codecov.io/gh/1hive/quests)
 [![CodeQL](https://github.com/1Hive/quests/actions/workflows/codeql-analysis.yml/badge.svg?branch=main)](https://github.com/1Hive/quests/actions/workflows/codeql-analysis.yml)
@@ -64,4 +66,3 @@ those integrations need migration before the complete app can be restored.
 
 - [Kanban board](https://app.zenhub.com/workspaces/quests-6092dda4c272a5000e858266/board)
 - Discord : 1Hive (Quests Swarm channel)
-- [Deployed app](https://quests.1hive.org/)
